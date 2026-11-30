@@ -14,7 +14,7 @@ return (
     onChange={(event) => setTekst(event.target.value)}
     placeholder="Nowa sentencja"
 />
-<button type="submit">Dodaj</button>
+<button type="submit" disabled={tekst.trim() === ''}>Dodaj</button>
 <p>Liczba znaków: {tekst.length}</p>
 </form>
 );
